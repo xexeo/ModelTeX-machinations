@@ -4,18 +4,18 @@
 
 # ModelTeX-machinations
 
-> **Status:** In development (WIP)
-
-**Machinations game economy diagrams (Dormans 2010 / Adams & Dormans 2012) for LaTeX / TikZ** — part of the [ModelTeX](https://xexeo.github.io/ModelTeX/) family, built natively on the OMG Diagram Definition 1.1 (`modeltex-base`) core.
+**Machinations game economy diagrams (Dormans 2012; Adams & Dormans 2012) for LaTeX / TikZ** — part of the [ModelTeX](https://xexeo.github.io/ModelTeX/) family, built natively on the OMG Diagram Definition 1.1 (`modeltex-base`) core.
 
 - **Web page (EN):** https://xexeo.github.io/ModelTeX-machinations/
 - **Página Web (PT-BR):** https://xexeo.github.io/ModelTeX-machinations/pt/
+- **Manual (PDF):** https://xexeo.github.io/ModelTeX-machinations/manual.pdf
+- **Version:** `0.1.0`
 
-## Planned Scope
+## Features
 
-- **Core Nodes:** `\MSource` (triangle up), `\MPool` (circle with graphical/numeric tokens), `\MDrain` (triangle down), `\MConverter` (triangle right with bar), `\MTrader` (opposing triangles), `\MGate` (diamond: deterministic/random), `\MDelay` (circle with hourglass/clock mark), `\MRegister` (octagon/box formula register), and `\MEndCondition` (double-ring stop node).
-- **Activation Modes:** `passive` (default), `interactive` (double outline), `automatic` (`*`), and `onstart` (`s`).
-- **Connections:** `\MResource` (solid resource flow with rate/random labels like `1`, `D6`, `all`), `\MState` (dashed state modifier with `+1`, `-2`, `>5`), `\MTrigger` (dashed `*` trigger), and `\MActivator` (conditional gate/activator).
+- **All 9 Core Nodes:** `\MSource`, `\MPool` (0–5 graphical dots or numeric counts + `cap=`), `\MDrain`, `\MConverter` (right triangle with bar), `\MTrader` (opposing triangles), `\MGate` (deterministic & `random`), `\MDelay` (hourglass mark), `\MRegister` (`formula=`), and `\MEndCondition` (double-ring stop node).
+- **Activation Modes:** `passive` (default), `interactive` (double outline), `automatic` (`*` badge), and `onstart` (`s` badge).
+- **All 4 Connection Types:** `\MResource` (solid resource flow), `\MState` (dashed state modifier), `\MTrigger` (`*`), and `\MActivator` (conditional gate).
 - **OMG DD 1.1 & Monochrome:** Full ID/endpoint validation via `modeltex-base`, global/scoped `\ModelTeXSetStyle`, and strict black-and-white `[monochrome]` output verified on both `pdfLaTeX` and `LuaLaTeX`.
 
 ## Repository Structure
