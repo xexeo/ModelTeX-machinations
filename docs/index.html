@@ -12,48 +12,34 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="nav-brand" href="./">
-        <img src="favicon.svg" alt="modeltex-machinations icon">
-        <span>ModelTeX<span class="suffix">-machinations</span></span>
-      </a>
-      <nav class="nav-links">
-        <a href="#overview">Overview</a>
-        <a href="#examples">Examples</a>
-        <a href="#install">Install</a>
-        <a href="manual.pdf">Manual PDF</a>
-        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
-        <span class="lang-switch" aria-label="Language">
-          <a href="./" aria-current="page"><span class="flag flag-us"></span>EN</a>
-          <a href="pt/"><span class="flag flag-br"></span>PT-BR</a>
-        </span>
-      </nav>
-    </div>
-  </header>
-
-  <main>
+<main>
     <section class="hero">
       <div class="wrap">
+        <div class="package-language"><span class="lang-switch" aria-label="Language">
+          <a href="./" aria-current="page"><span class="flag flag-us"></span>EN</a>
+          <a href="pt/"><span class="flag flag-br"></span>PT-BR</a>
+        </span></div>
         <div class="hero-logo-wrap"><img class="hero-logo" src="logo.svg" alt="modeltex-machinations logo"></div>
+<h1>Machinations game economy diagrams in native LaTeX &amp; TikZ</h1>
+        <p class="lead">Model game economies, resource flows and feedback loops in LaTeX and TikZ.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-machinations">GitHub</a>
+          <a class="btn btn-secondary" href="manual.pdf">Manual</a>
+          <a class="btn btn-secondary" href="#quick-reference">Quick Reference</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/">ModelTeX</a>
+        </div>
         <div class="badges">
           <span class="badge stable">v0.1.0 · OMG DD 1.1</span>
           <span class="badge">Dormans (2012) · Machinations</span>
           <span class="badge">pdfLaTeX &amp; LuaLaTeX</span>
           <span class="badge">LPPL 1.3c</span>
         </div>
-        <h1>Machinations game economy diagrams in native LaTeX &amp; TikZ</h1>
-        <p class="lead">Model internal game economies, feedback loops, and emergent mechanics following Joris Dormans' Machinations framework, built natively on the OMG Diagram Definition 1.1 core of <code>modeltex-base</code> — with Sources, Pools, Drains, Converters, Traders, Gates, Delays, Registers, End Conditions, resource/state connections, and pure black-and-white <code>monochrome</code> output.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="manual.pdf">Read the 4-Phase Manual (PDF)</a>
-          <a class="btn btn-secondary" href="#examples">Explore Examples</a>
-        </div>
       </div>
     </section>
 
     <section class="alt" id="overview">
       <div class="wrap">
-        <h2 class="sec-title">Complete Machinations Vocabulary over OMG DD 1.1</h2>
+        <h2 class="sec-title" id="quick-reference">Quick Reference</h2>
         <p class="sec-sub">Generated from a single 4-phase literate source (<code>modeltex-machinations.dtx</code>) with a 4-test executable verification suite.</p>
         <div class="cards-3">
           <article class="card">
